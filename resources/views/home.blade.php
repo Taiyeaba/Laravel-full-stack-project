@@ -621,7 +621,7 @@
                                     <i class="fas fa-clock mr-1"></i> 45 min
                                 </span>
                             </div>
-                        </div>
+                     </div>
                         <div class="p-6">
                             <h3 class="text-xl font-bold text-gray-800 mb-2">Chicken Tikka Masala</h3>
                             <p class="text-gray-600 mb-4">Creamy Indian chicken curry with aromatic spices.</p>
